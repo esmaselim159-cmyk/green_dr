@@ -1,0 +1,56 @@
+name: green_dr
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking & HTTP Client Packages for API Communication
+  http: ^1.2.0
+  dio: ^5.4.0
+
+  # Local Storage & SQLite Database Management
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # State Management Architecture
+  provider: ^6.1.2
+
+  # Key-Value Pair Local Caching (Session & Preferences Storage)
+  shared_preferences: ^2.2.2
+
+  # UI Components & Native Device Features
+  cupertino_icons: ^1.0.8
+  share_plus: ^7.2.1
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Development Tool for Automating Launcher Icons Generation
+  flutter_launcher_icons: ^0.14.3
+
+# Native Mobile Launcher Icons Configurations
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#2D6A4F"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  # Static Assets & Global Image Directory Bundling
+  assets:
+    - assets/images/
+    - assets/icon/
